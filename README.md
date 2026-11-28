@@ -1,7 +1,7 @@
 # micro-jl
 A [micro](https://github.com/las-r/micro) interpreter written in Julia.
 
-The subset this interpreter supports lacks importing capability, similar to [microbe](https://github.com/las-r/microbe).
+This interpreter lacks `else if` and `import` capabilties, similar to [microbe](https://github.com/las-r/microbe).
 
 ## Building
 Prerequisites: Julia, `PackageCompiler.jl`
