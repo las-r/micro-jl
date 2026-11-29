@@ -68,7 +68,12 @@ module Nodes
         if n.op == "&&" return Int(x != 0 && evaluate(n.y, env) != 0) end
         if n.op == "||" return Int(x != 0 || evaluate(n.y, env) != 0) end
         y = evaluate(n.y, env)
-        if n.op == "+" return x + y end
+        if n.op == "+"
+            if x isa AbstractString || y isa AbstractString
+                return string(x, y)
+            end
+            return x + y
+        end
         if n.op == "-" return x - y end
         if n.op == "*" return x * y end
         if n.op == "/" return x / y end
